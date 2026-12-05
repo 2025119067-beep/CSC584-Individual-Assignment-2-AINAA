@@ -28,19 +28,19 @@ Ainaa's Digital Profile is a web-based Profile Management System developed using
 
 The system includes the following features:
 
-1\. \*\*Create Student Profile\*\* – Allows users to submit a new student profile.
+1\. Create Student Profile – Allows users to submit a new student profile.
 
-2\. \*\*View All Profiles\*\* – Displays all student profiles stored in the database.
+2\. View All Profiles – Displays all student profiles stored in the database.
 
-3\. \*\*Search by Student ID\*\* – Allows users to find a profile using a student ID.
+3\. Search by Student ID – Allows users to find a profile using a student ID.
 
-4\. \*\*Search by Name\*\* – Allows users to search for profiles using a student's name.
+4\. Search by Name – Allows users to search for profiles using a student's name.
 
-5\. \*\*Edit Profile\*\* – Allows users to update existing profile information.
+5\. Edit Profile– Allows users to update existing profile information.
 
-6\. \*\*Delete Profile\*\* – Allows users to remove a student profile from the database.
+6\. Delete Profile – Allows users to remove a student profile from the database.
 
-7.\*\*Live Profile Review\*\* – Allows users to preview their profile information while filling in the form before submitting it.
+7\.Live Profile Review – Allows users to preview their profile information while filling in the form before submitting it.
 
 
 
@@ -50,7 +50,7 @@ The system includes the following features:
 
 
 
-\#### 1. Main Page
+\ 1. Main Page
 
 ![Main Page 1](Mainpage_1.png)
 
@@ -60,31 +60,31 @@ The system includes the following features:
 
 
 
-\#### 2. Profile Submission
+\ 2. Profile Submission
 
 ![Profile Submission](Profile-Submission.png)
 
 
 
-\#### 3. Search Profile
+\ 3. Search Profile
 
 ![Search Profile](Search-profile.jpeg)
 
 
 
-\#### 4. View All Profiles
+\ 4. View All Profiles
 
 ![View Profile](View-profile.jpeg)
 
 
 
-\#### 5. Edit Profile
+\ 5. Edit Profile
 
 ![Edit Profile](Edit-page.jpeg)
 
 
 
-\#### 6. Delete Profile
+\ 6. Delete Profile
 
 ![Delete Profile](Delete.png)
 
