@@ -49,8 +49,7 @@ The system includes the following features:
 **System Screenshots**
 
 
-
-\ 1. Main Page
+1. Main Page
 
 ![Main Page 1](Mainpage_1.png)
 
@@ -60,31 +59,31 @@ The system includes the following features:
 
 
 
-\ 2. Profile Submission
+2. Profile Submission
 
 ![Profile Submission](Profile-Submission.png)
 
 
 
-\ 3. Search Profile
+3. Search Profile
 
 ![Search Profile](Search-profile.jpeg)
 
 
 
-\ 4. View All Profiles
+4. View All Profiles
 
 ![View Profile](View-profile.jpeg)
 
 
 
-\ 5. Edit Profile
+5. Edit Profile
 
 ![Edit Profile](Edit-page.jpeg)
 
 
 
-\ 6. Delete Profile
+6. Delete Profile
 
 ![Delete Profile](Delete.png)
 
