@@ -52,39 +52,39 @@ The system includes the following features:
 
 \#### 1. Main Page
 
-!\[Main Page 1](screenshots/Mainpage\_1.png)
+![Main Page 1](Mainpage_1.png)
 
 
 
-!\[Main Page 2](screenshots/Mainpage\_2.png)
+![Main Page 2](Mainpage_2.png)
 
 
 
 \#### 2. Profile Submission
 
-!\[Profile Submission](screenshots/Profile-Submission.png)
+![Profile Submission](Profile-Submission.png)
 
 
 
 \#### 3. Search Profile
 
-!\[Search Profile](screenshots/Search-profile.jpeg)
+![Search Profile](Search-profile.jpeg)
 
 
 
 \#### 4. View All Profiles
 
-!\[View Profile](screenshots/View-profile.jpeg)
+![View Profile](View-profile.jpeg)
 
 
 
 \#### 5. Edit Profile
 
-!\[Edit Profile](screenshots/Edit-page.jpeg)
+![Edit Profile](Edit-page.jpeg)
 
 
 
 \#### 6. Delete Profile
 
-!\[Delete Profile](screenshots/Delete.png)
+![Delete Profile](Delete.png)
 
